@@ -5,7 +5,7 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.0.6] - 2026-12-16
 
 ### Fixed
 - Observation page: the Data Quality Assessment and "More from" sections no
@@ -160,6 +160,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dark logo swap; images, avatars, observation photos, and map tiles are never
   inverted.
 
+[1.0.6]: https://github.com/bthorson1029/iNatDark/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/bthorson1029/iNatDark/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/bthorson1029/iNatDark/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/bthorson1029/iNatDark/compare/v1.0.2...v1.0.3
