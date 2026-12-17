@@ -22,12 +22,16 @@ html.inat-dark body,
 html.inat-dark .mainrow .main-col,
 html.inat-dark #ObservationShow .data_quality_assessment,
 html.inat-dark #ObservationShow .more_from,
+html.inat-dark #ObservationShow .data_quality_assessment::before,
+html.inat-dark #ObservationShow .more_from::before,
 html.inat-dark #wrapper > .container,
 html.inat-dark #wrapper > .container .col-sm-8,
 html.inat-dark #app,
 html.inat-dark #ProjectsShow .Content,
 html.inat-dark .profile-container,
-html.inat-dark #hero-container {
+html.inat-dark #hero-container,
+html.inat-dark #Lifelist .FlexGrid,
+html.inat-dark #Lifelist .nested > .branch:last-child::before {
     background: var(--bg) !important;
     color: var(--text) !important;
 }
@@ -388,7 +392,9 @@ html.inat-dark .QualityMetrics>.panel.panel-default {
 }
 
 html.inat-dark #ObservationShow .data_quality_assessment,
-html.inat-dark #ObservationShow .more_from {
+html.inat-dark #ObservationShow .more_from,
+html.inat-dark #ObservationShow .data_quality_assessment::before,
+html.inat-dark #ObservationShow .more_from::before {
     border-top-color: var(--border) !important;
 }
 
@@ -619,7 +625,11 @@ html.inat-dark .obs-card,
 html.inat-dark .observation-card,
 html.inat-dark .Observation,
 html.inat-dark .ObservationField,
-html.inat-dark .Identification {
+html.inat-dark .Identification,
+html.inat-dark .TaxonThumbnail,
+html.inat-dark .recent-observations-title,
+html.inat-dark #browsingtaxa,
+html.inat-dark #pageheader h2 {
     background: var(--card) !important;
     color: var(--text) !important;
     border-color: var(--border) !important;
@@ -637,6 +647,7 @@ html.inat-dark .list-group-item {
 /* Tab bars / pills / filters */
 html.inat-dark .nav-tabs,
 html.inat-dark .tabs,
+html.inat-dark .ui-tabs-nav > li,
 html.inat-dark .tab-bar,
 html.inat-dark .pill,
 html.inat-dark .chip,
@@ -670,14 +681,17 @@ html.inat-dark #tools-container .container {
 }
 
 html.inat-dark .nav-tabs>li>a,
-html.inat-dark .tabs a {
+html.inat-dark .tabs a,
+html.inat-dark .ui-tabs-nav > li > a {
     color: var(--text) !important;
     border-color: var(--border) !important;
 }
 
 html.inat-dark .nav-tabs>li.active>a,
 html.inat-dark .nav-tabs>li>a:hover,
-html.inat-dark .tabs .active a {
+html.inat-dark .tabs .active a,
+html.inat-dark .ui-tabs-nav > li.ui-tabs-active,
+html.inat-dark #browsingtaxa a.selected {
     background: #1e2127 !important;
     color: var(--text) !important;
 }
@@ -690,7 +704,8 @@ html.inat-dark #charts.Charts>ul>li>a {
 
 /* Buttons (more variants) */
 html.inat-dark .btn-default,
-html.inat-dark .btn-secondary {
+html.inat-dark .btn-secondary,
+html.inat-dark button.ui-multiselect {
     background: var(--card) !important;
     color: var(--text) !important;
     border-color: var(--border) !important;
@@ -812,7 +827,15 @@ html.inat-dark .filters-center-col,
 html.inat-dark .Charts .tab-content,
 html.inat-dark #main-tabs-content,
 html.inat-dark .establishment-means div,
+html.inat-dark .tab-section,
 html.inat-dark .tab-section > div,
+html.inat-dark .toctitle h2,
+html.inat-dark .ui-tabs-nav,
+html.inat-dark #Lifelist .details-col,
+html.inat-dark #Lifelist .iconic-taxon-icon,
+html.inat-dark #Lifelist .view-selectors .pill-button,
+html.inat-dark #Lifelist .nested::before,
+html.inat-dark #Lifelist .branch::before,
 html.inat-dark .mw-heading h2,
 html.inat-dark .mw-heading h3,
 html.inat-dark .observations .attribute,
@@ -839,7 +862,8 @@ html.inat-dark .table-striped>tbody>tr:nth-child(odd) {
 html.inat-dark .card a,
 html.inat-dark .thread a,
 html.inat-dark .comment a,
-html.inat-dark .activity a {
+html.inat-dark .activity a,
+html.inat-dark #ObservationShow .more_from .view a {
     color: var(--link) !important;
 }
 
@@ -999,6 +1023,7 @@ html.inat-dark .TaxonThumbnail .badge.with-tip > a {
 /* Dark text on iNat's colored badges and highlights, as in light mode */
 html.inat-dark .quality_grade.research,
 html.inat-dark a.needs_id_notice,
+html.inat-dark #Lifelist .badge.green,
 html.inat-dark mark,
 html.inat-dark #footer a.btn-primary {
     color: var(--bg) !important;
@@ -1228,7 +1253,8 @@ html.inat-dark .thumbnail {
     box-shadow: 0 1px 0 rgba(0, 0, 0, .25);
 }
 
-html.inat-dark .thumbnail .caption {
+html.inat-dark .thumbnail .caption,
+html.inat-dark .TaxonThumbnail [class*="caption--"] {
     color: var(--text) !important;
     /* padding: var(--space-3) !important; */
 }
@@ -1341,7 +1367,8 @@ html.inat-dark .observations.mini .observation {
     border-bottom-color: var(--border) !important;
 }
 
-html.inat-dark .observations.mini a.research_grade_notice {
+html.inat-dark .observations.mini a.research_grade_notice,
+html.inat-dark #Lifelist .badge.green {
     background-color: var(--brand-green) !important;
 }
 
@@ -1410,6 +1437,11 @@ html.inat-dark .ObservationModal h4,
 html.inat-dark .ProjectsMenu ul a,
 html.inat-dark .split-taxon a.display-name.comname,
 html.inat-dark #new_user .remember-forgot label,
+html.inat-dark #user-subheader .site-affiliation a,
+html.inat-dark #pageheader h2 a,
+html.inat-dark .ui-tabs .ui-tabs-panel,
+html.inat-dark form.subscribe,
+html.inat-dark label.inter,
 html.inat-dark .ObservationModal .IdentificationForm h3,
 html.inat-dark .ObservationModal .CommentForm h3,
 html.inat-dark .ObservationModal .inat-tabs li a,
@@ -1431,7 +1463,8 @@ html.inat-dark #projectnav .curatorlabel {
     color: var(--text) !important;
 }
 
-html.inat-dark .ProgressChart .chart {
+html.inat-dark .ProgressChart .chart,
+html.inat-dark .datum .remainder {
     background: var(--border) !important;
 }
 
