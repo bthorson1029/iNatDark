@@ -16,6 +16,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   captions, and the "View: All · date · Calendar" links use the link color.
 - Profile pages: the "iNaturalist" network affiliation link next to the join
   date is readable instead of near-black.
+- Life list: the page is dark instead of white, the tree's connector lines and
+  end caps match the dark background, and the green "observations of exactly
+  this taxon" badges stay green as in light mode.
+- Place pages: the tabs, the taxon browser sidebar, the place name box over the
+  map, the Establishment menu, the confirmed-species progress bar and the
+  "Threatened" and "Subscribe" labels are dark and readable.
+- Taxon page: the "Recent Observations" label on the Map tab is dark instead of
+  white, Similar Species cards are dark, and the Taxonomy, Status and
+  Wikipedia contents dividers use the dark border color.
 
 ## [1.0.5] - 2026-11-06
 
