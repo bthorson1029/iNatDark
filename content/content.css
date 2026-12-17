@@ -22,6 +22,8 @@ html.inat-dark body,
 html.inat-dark .mainrow .main-col,
 html.inat-dark #ObservationShow .data_quality_assessment,
 html.inat-dark #ObservationShow .more_from,
+html.inat-dark #ObservationShow .data_quality_assessment::before,
+html.inat-dark #ObservationShow .more_from::before,
 html.inat-dark #wrapper > .container,
 html.inat-dark #wrapper > .container .col-sm-8,
 html.inat-dark #app,
@@ -388,7 +390,9 @@ html.inat-dark .QualityMetrics>.panel.panel-default {
 }
 
 html.inat-dark #ObservationShow .data_quality_assessment,
-html.inat-dark #ObservationShow .more_from {
+html.inat-dark #ObservationShow .more_from,
+html.inat-dark #ObservationShow .data_quality_assessment::before,
+html.inat-dark #ObservationShow .more_from::before {
     border-top-color: var(--border) !important;
 }
 
@@ -619,7 +623,8 @@ html.inat-dark .obs-card,
 html.inat-dark .observation-card,
 html.inat-dark .Observation,
 html.inat-dark .ObservationField,
-html.inat-dark .Identification {
+html.inat-dark .Identification,
+html.inat-dark .TaxonThumbnail {
     background: var(--card) !important;
     color: var(--text) !important;
     border-color: var(--border) !important;
@@ -839,7 +844,8 @@ html.inat-dark .table-striped>tbody>tr:nth-child(odd) {
 html.inat-dark .card a,
 html.inat-dark .thread a,
 html.inat-dark .comment a,
-html.inat-dark .activity a {
+html.inat-dark .activity a,
+html.inat-dark #ObservationShow .more_from .view a {
     color: var(--link) !important;
 }
 
@@ -1228,7 +1234,8 @@ html.inat-dark .thumbnail {
     box-shadow: 0 1px 0 rgba(0, 0, 0, .25);
 }
 
-html.inat-dark .thumbnail .caption {
+html.inat-dark .thumbnail .caption,
+html.inat-dark .TaxonThumbnail [class*="caption--"] {
     color: var(--text) !important;
     /* padding: var(--space-3) !important; */
 }
@@ -1410,6 +1417,7 @@ html.inat-dark .ObservationModal h4,
 html.inat-dark .ProjectsMenu ul a,
 html.inat-dark .split-taxon a.display-name.comname,
 html.inat-dark #new_user .remember-forgot label,
+html.inat-dark #user-subheader .site-affiliation a,
 html.inat-dark .ObservationModal .IdentificationForm h3,
 html.inat-dark .ObservationModal .CommentForm h3,
 html.inat-dark .ObservationModal .inat-tabs li a,

@@ -5,6 +5,18 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Observation page: the Data Quality Assessment and "More from" sections no
+  longer show white and light gray bands at the bottom of the page. iNaturalist
+  now paints these full-width backgrounds and dividers with a pseudo-element,
+  which the dark theme now covers.
+- Observation page: the "More from" observation cards are dark with readable
+  captions, and the "View: All · date · Calendar" links use the link color.
+- Profile pages: the "iNaturalist" network affiliation link next to the join
+  date is readable instead of near-black.
+
 ## [1.0.5] - 2026-11-06
 
 ### Fixed
